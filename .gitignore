@@ -1,0 +1,16 @@
+# Private candidate-specific materials — never commit these
+private/
+personal/
+local-private/
+*-private.md
+candidate-profile.local.md
+career-evidence.local.md
+target-roles.local.md
+outreach-examples.local.md
+application-tracker.local.md
+application-profile.local.md
+resume*.pdf
+*.key
+*.pem
+.env
+.env.*
